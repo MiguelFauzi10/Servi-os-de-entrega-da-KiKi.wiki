@@ -45,6 +45,7 @@ A tela de menu disponibiliza ao jogador as opções de voltar ao jogo, retomando
 
 O esboço da cena de créditos apresenta a organização das informações referentes aos responsáveis pelo desenvolvimento do jogo e demais informações relacionadas ao projeto.
 
-<img width="1920" height="1080" alt="giblih conceitos  (1)" src="https://github.com/user-attachments/assets/65b01179-f880-4bd2-8ca5-769e78c801f8" />
+<img width="1920" height="1080" alt="giblih conceitos  (2)" src="https://github.com/user-attachments/assets/a1cf6595-4c12-4f6b-bda0-d38d613eb6bc" />
+
 
 
