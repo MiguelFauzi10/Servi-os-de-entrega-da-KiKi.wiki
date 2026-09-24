@@ -46,3 +46,7 @@ Durante o desenvolvimento de *Kiki: Asas da Cidade*, utilizamos o **Unity Versio
 https://cloud.unity.com/home/organizations/4674204493289/projects/d50c5ff5-9dd2-43ba-a2bc-d69ada167eda
 
 O convite para acesso ao projeto foi enviado ao professor responsável pela atividade, permitindo que ele possa acompanhar o projeto e seus arquivos. Esperamos que goste do resultado!
+
+https://github.com/user-attachments/assets/440f33bc-1e82-4010-a231-65c683acdda9
+
+
